@@ -1,0 +1,48 @@
+{
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "chat654098",
+          "appId": "1:1029353265921:android:c51ae243c81e66e4ba9900",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "chat654098",
+          "appId": "1:1029353265921:ios:df84348f259af4a3ba9900",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "chat654098",
+          "configurations": {
+            "android": "1:1029353265921:android:c51ae243c81e66e4ba9900",
+            "ios": "1:1029353265921:ios:df84348f259af4a3ba9900",
+            "web": "1:1029353265921:web:f7b0dd052d868201ba9900"
+          }
+        }
+      }
+    }
+  }
+}

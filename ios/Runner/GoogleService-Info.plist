@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>1029353265921-qnt9p7oggfr686f9j9nu5ndcg1op2nl6.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.1029353265921-qnt9p7oggfr686f9j9nu5ndcg1op2nl6</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>1029353265921-3ofac9mieg9pp8nhahsglj838e40ui5r.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyArXVtEtmlt1uHcJ3k-YWZwwHGF5T7xjNQ</string>
+	<key>GCM_SENDER_ID</key>
+	<string>1029353265921</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.remipro.flow</string>
+	<key>PROJECT_ID</key>
+	<string>chat654098</string>
+	<key>STORAGE_BUCKET</key>
+	<string>chat654098.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:1029353265921:ios:df84348f259af4a3ba9900</string>
+	<key>DATABASE_URL</key>
+	<string>https://chat654098-default-rtdb.asia-southeast1.firebasedatabase.app</string>
+</dict>
+</plist>
